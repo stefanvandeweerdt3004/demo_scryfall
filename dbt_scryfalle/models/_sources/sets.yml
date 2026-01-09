@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: set
+    database: SBX_STEFANVANDEWEERDT
+    schema: SCRYFALL
+    loader: Custom
+    tables:
+      - name: scryfall_sets
+        description: "holds all sets information downloaded from scryfall.com"

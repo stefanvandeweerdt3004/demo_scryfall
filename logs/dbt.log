@@ -1,0 +1,321 @@
+[0m12:39:06.055730 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a6f5a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be8fed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be8fd90>]}
+
+
+============================== 12:39:06.114528 | 255099ef-e742-45ed-a6b4-e53d904724de ==============================
+[0m12:39:06.114528 [info ] [MainThread]: Running with dbt=1.11.2
+[0m12:39:06.115436 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'version_check': 'True', 'target_path': 'None', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'empty': 'None', 'use_colors': 'True', 'static_parser': 'True', 'quiet': 'False', 'log_cache_events': 'False', 'log_path': 'logs', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'warn_error': 'None', 'write_json': 'True', 'invocation_command': 'dbt init dbt_scryfalle', 'partial_parse': 'True', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall'}
+[0m12:39:06.202175 [debug] [MainThread]: Starter project path: /Users/stefan/projects/biz_dbt_scryfall/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m12:39:06.213444 [info ] [MainThread]: 
+Your new dbt project "dbt_scryfalle" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:39:06.213921 [info ] [MainThread]: Setting up your profile.
+[0m12:39:17.298393 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:39:17.299003 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:39:17.299436 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:41:25.137081 [info ] [MainThread]: Profile dbt_scryfalle written to /Users/stefan/projects/biz_dbt_scryfall/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:41:25.139995 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 139.16829, "process_in_blocks": "0", "process_kernel_time": 1.084393, "process_mem_max_rss": "152006656", "process_out_blocks": "0", "process_user_time": 4.593768}
+[0m12:41:25.141057 [debug] [MainThread]: Command `dbt init` succeeded at 12:41:25.140839 after 139.17 seconds
+[0m12:41:25.141600 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ce56b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ce529f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ce97460>]}
+[0m12:41:25.142219 [debug] [MainThread]: Flushing usage events
+[0m12:41:25.806168 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:24:51.607068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da4cc20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f0e7610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f0e7890>]}
+
+
+============================== 13:24:51.614885 | 6365b87e-ca5e-4e19-a19b-6029ea6db40f ==============================
+[0m13:24:51.614885 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:24:51.615587 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'debug': 'False', 'partial_parse': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall', 'log_format': 'default', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'no_print': 'None', 'log_cache_events': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'empty': 'None', 'use_colors': 'True'}
+[0m13:24:51.650028 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:24:51.650606 [info ] [MainThread]: python version: 3.13.11
+[0m13:24:51.650981 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:24:51.651333 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:24:51.654776 [info ] [MainThread]: Using profiles dir at /Users/stefan/projects/biz_dbt_scryfall
+[0m13:24:51.655152 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/projects/biz_dbt_scryfall/profiles.yml
+[0m13:24:51.655592 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:24:51.655968 [info ] [MainThread]: Configuration:
+[0m13:24:51.656306 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:24:51.656638 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:24:51.656965 [info ] [MainThread]: Required dependencies:
+[0m13:24:51.657378 [debug] [MainThread]: Executing "git --help"
+[0m13:24:51.685829 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:24:51.686990 [debug] [MainThread]: STDERR: "b''"
+[0m13:24:51.687420 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:24:51.687952 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:24:51.688474 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:24:51.688829 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'default' does not have a target named 'dev'. The valid target names for this profile are:
+   - sandbox
+
+
+[0m13:24:51.689185 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml> not found
+
+[0m13:24:51.690062 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.1661434, "process_in_blocks": "0", "process_kernel_time": 0.410966, "process_mem_max_rss": "100315136", "process_out_blocks": "0", "process_user_time": 1.722617}
+[0m13:24:51.690673 [debug] [MainThread]: Command `dbt debug` failed at 13:24:51.690546 after 0.17 seconds
+[0m13:24:51.691228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f20c050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f11db50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f17cf30>]}
+[0m13:24:51.691754 [debug] [MainThread]: Flushing usage events
+[0m13:24:52.366067 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:26:12.224962 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112660c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135f3750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135f3890>]}
+
+
+============================== 13:26:12.232267 | cb5f3593-c8ae-4ac6-81e1-211236c93d6b ==============================
+[0m13:26:12.232267 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:26:12.233088 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'target_path': 'None', 'cache_selected_only': 'False', 'quiet': 'False', 'write_json': 'True', 'debug': 'False', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall', 'static_parser': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'invocation_command': 'dbt debug', 'introspect': 'True', 'warn_error': 'None', 'empty': 'None', 'indirect_selection': 'eager', 'log_format': 'default'}
+[0m13:26:12.264867 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:26:12.265858 [info ] [MainThread]: python version: 3.13.11
+[0m13:26:12.266540 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:26:12.267176 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:26:12.272365 [info ] [MainThread]: Using profiles dir at /Users/stefan/projects/biz_dbt_scryfall
+[0m13:26:12.273091 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/projects/biz_dbt_scryfall/profiles.yml
+[0m13:26:12.273626 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:26:12.274206 [info ] [MainThread]: Configuration:
+[0m13:26:12.274741 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:26:12.275388 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:26:12.275778 [info ] [MainThread]: Required dependencies:
+[0m13:26:12.276337 [debug] [MainThread]: Executing "git --help"
+[0m13:26:12.306262 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:26:12.307334 [debug] [MainThread]: STDERR: "b''"
+[0m13:26:12.307737 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:26:12.308139 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:26:12.308657 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:26:12.309016 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'default' does not have a target named 'dev'. The valid target names for this profile are:
+   - sandbox
+
+
+[0m13:26:12.309385 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml> not found
+
+[0m13:26:12.310390 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.17226584, "process_in_blocks": "0", "process_kernel_time": 0.320514, "process_mem_max_rss": "99254272", "process_out_blocks": "0", "process_user_time": 1.686903}
+[0m13:26:12.311085 [debug] [MainThread]: Command `dbt debug` failed at 13:26:12.310942 after 0.17 seconds
+[0m13:26:12.311699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113714050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113629d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113688f30>]}
+[0m13:26:12.312278 [debug] [MainThread]: Flushing usage events
+[0m13:26:13.669779 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:26:37.197128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b354c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c9eb750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c9eb890>]}
+
+
+============================== 13:26:37.202480 | ce371107-1999-4432-ab84-aa240e3da540 ==============================
+[0m13:26:37.202480 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:26:37.203409 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'debug': 'False', 'quiet': 'False', 'target_path': 'None', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'partial_parse': 'True', 'introspect': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'use_colors': 'True', 'log_path': 'logs', 'log_format': 'default', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'version_check': 'True', 'fail_fast': 'False'}
+[0m13:26:37.222333 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:26:37.222873 [info ] [MainThread]: python version: 3.13.11
+[0m13:26:37.223304 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:26:37.223729 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:26:37.846279 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m13:26:37.846918 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m13:26:37.847392 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m13:26:37.923506 [info ] [MainThread]: Using profiles dir at /Users/stefan/projects/biz_dbt_scryfall
+[0m13:26:37.924130 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/projects/biz_dbt_scryfall/profiles.yml
+[0m13:26:37.924663 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:26:37.928003 [info ] [MainThread]: adapter type: snowflake
+[0m13:26:37.928495 [info ] [MainThread]: adapter version: 1.11.0
+[0m13:26:37.929648 [info ] [MainThread]: Configuration:
+[0m13:26:37.930675 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:26:37.931474 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:26:37.932040 [info ] [MainThread]: Required dependencies:
+[0m13:26:37.932523 [debug] [MainThread]: Executing "git --help"
+[0m13:26:37.958010 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:26:37.959277 [debug] [MainThread]: STDERR: "b''"
+[0m13:26:37.959812 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:26:37.960310 [info ] [MainThread]: Connection:
+[0m13:26:37.961049 [info ] [MainThread]:   account: pz96004.europe-west4.gcp
+[0m13:26:37.963000 [info ] [MainThread]:   user: stefan.vandeweerdt@biztory.be
+[0m13:26:37.963829 [info ] [MainThread]:   database: SBX_STEFANVANDEWEERDT
+[0m13:26:37.964385 [info ] [MainThread]:   warehouse: WH_ENGINEER
+[0m13:26:37.965008 [info ] [MainThread]:   role: ENGINEER
+[0m13:26:37.965666 [info ] [MainThread]:   schema: SCRYFALL
+[0m13:26:37.966360 [info ] [MainThread]:   authenticator: externalbrowser
+[0m13:26:37.966800 [info ] [MainThread]:   oauth_client_id: None
+[0m13:26:37.967202 [info ] [MainThread]:   query_tag: None
+[0m13:26:37.967607 [info ] [MainThread]:   client_session_keep_alive: False
+[0m13:26:37.968002 [info ] [MainThread]:   host: None
+[0m13:26:37.968418 [info ] [MainThread]:   port: None
+[0m13:26:37.968801 [info ] [MainThread]:   proxy_host: None
+[0m13:26:37.969188 [info ] [MainThread]:   proxy_port: None
+[0m13:26:37.969566 [info ] [MainThread]:   protocol: None
+[0m13:26:37.970098 [info ] [MainThread]:   connect_retries: 1
+[0m13:26:37.970515 [info ] [MainThread]:   connect_timeout: None
+[0m13:26:37.970896 [info ] [MainThread]:   retry_on_database_errors: False
+[0m13:26:37.971267 [info ] [MainThread]:   retry_all: False
+[0m13:26:37.972186 [info ] [MainThread]:   insecure_mode: False
+[0m13:26:37.972706 [info ] [MainThread]:   reuse_connections: True
+[0m13:26:37.973189 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m13:26:37.973588 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m13:26:37.974458 [info ] [MainThread]: Registered adapter: snowflake=1.11.0
+[0m13:26:38.281118 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m13:26:38.367788 [debug] [MainThread]: Using snowflake connection "debug"
+[0m13:26:38.368251 [debug] [MainThread]: On debug: select 1 as id
+[0m13:26:38.368608 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:26:43.143223 [debug] [MainThread]: SQL status: SUCCESS 1 in 4.774 seconds
+[0m13:26:43.145894 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:26:43.146572 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:26:43.147084 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml> not found
+
+[0m13:26:43.148118 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 6.0317984, "process_in_blocks": "0", "process_kernel_time": 0.516833, "process_mem_max_rss": "148385792", "process_out_blocks": "0", "process_user_time": 2.251281}
+[0m13:26:43.148902 [debug] [MainThread]: Command `dbt debug` failed at 13:26:43.148731 after 6.03 seconds
+[0m13:26:43.149547 [debug] [MainThread]: Connection 'debug' was left open.
+[0m13:26:43.150029 [debug] [MainThread]: On debug: Close
+[0m13:26:43.432937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dbae780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dbe1b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dcaa8b0>]}
+[0m13:26:43.434021 [debug] [MainThread]: Flushing usage events
+[0m13:26:44.299559 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:29:47.779759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1072a8c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10897b610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10897b890>]}
+
+
+============================== 13:29:47.786940 | 2ecdea7d-55a1-4e39-861e-f656fb19aaa9 ==============================
+[0m13:29:47.786940 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:29:47.787686 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'write_json': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'target_path': 'None', 'partial_parse': 'True', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall', 'empty': 'None', 'quiet': 'False', 'log_path': '/Users/stefan/projects/biz_dbt_scryfall/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'static_parser': 'True', 'printer_width': '80'}
+[0m13:29:47.813608 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:29:47.814098 [info ] [MainThread]: python version: 3.13.11
+[0m13:29:47.814516 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:29:47.814891 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:29:47.818571 [info ] [MainThread]: Using profiles dir at /Users/stefan/projects/biz_dbt_scryfall
+[0m13:29:47.818941 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/projects/biz_dbt_scryfall/profiles.yml
+[0m13:29:47.819491 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:29:47.948900 [info ] [MainThread]: Configuration:
+[0m13:29:47.949505 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:29:47.949995 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:29:47.950430 [info ] [MainThread]: Required dependencies:
+[0m13:29:47.950956 [debug] [MainThread]: Executing "git --help"
+[0m13:29:47.973774 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:29:47.974999 [debug] [MainThread]: STDERR: "b''"
+[0m13:29:47.976180 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:29:47.976734 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:29:47.977258 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:29:47.977692 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'dbt_scryfalle'
+
+
+[0m13:29:47.979100 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.28294078, "process_in_blocks": "0", "process_kernel_time": 0.361076, "process_mem_max_rss": "102371328", "process_out_blocks": "0", "process_user_time": 1.815583}
+[0m13:29:47.979733 [debug] [MainThread]: Command `dbt debug` failed at 13:29:47.979602 after 0.28 seconds
+[0m13:29:47.980347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107bceb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108af3890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a13f00>]}
+[0m13:29:47.980881 [debug] [MainThread]: Flushing usage events
+[0m13:29:48.662860 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:30:50.569622 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fdb0c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111483610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111483890>]}
+
+
+============================== 13:30:50.574549 | 419f702d-e5c8-47ed-9798-86f9b1ad118c ==============================
+[0m13:30:50.574549 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:30:50.575384 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'no_print': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'quiet': 'False', 'log_path': '/Users/stefan/projects/biz_dbt_scryfall/logs', 'introspect': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'use_colors': 'True', 'debug': 'False', 'profiles_dir': '/Users/stefan/projects/biz_dbt_scryfall', 'printer_width': '80', 'empty': 'None', 'target_path': 'None', 'static_parser': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None'}
+[0m13:30:50.591140 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:30:50.592228 [info ] [MainThread]: python version: 3.13.11
+[0m13:30:50.592691 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:30:50.593064 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:30:51.140691 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m13:30:51.141256 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m13:30:51.141769 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m13:30:51.215771 [info ] [MainThread]: Using profiles dir at /Users/stefan/projects/biz_dbt_scryfall
+[0m13:30:51.216495 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/projects/biz_dbt_scryfall/profiles.yml
+[0m13:30:51.217059 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:30:51.219792 [info ] [MainThread]: adapter type: snowflake
+[0m13:30:51.220429 [info ] [MainThread]: adapter version: 1.11.0
+[0m13:30:51.342042 [info ] [MainThread]: Configuration:
+[0m13:30:51.342575 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:30:51.343069 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:30:51.343508 [info ] [MainThread]: Required dependencies:
+[0m13:30:51.344039 [debug] [MainThread]: Executing "git --help"
+[0m13:30:51.366328 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:30:51.367475 [debug] [MainThread]: STDERR: "b''"
+[0m13:30:51.367918 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:30:51.368345 [info ] [MainThread]: Connection:
+[0m13:30:51.368794 [info ] [MainThread]:   account: pz96004.europe-west4.gcp
+[0m13:30:51.369177 [info ] [MainThread]:   user: stefan.vandeweerdt@biztory.be
+[0m13:30:51.369547 [info ] [MainThread]:   database: SBX_STEFANVANDEWEERDT
+[0m13:30:51.369918 [info ] [MainThread]:   warehouse: WH_ENGINEER
+[0m13:30:51.370280 [info ] [MainThread]:   role: ENGINEER
+[0m13:30:51.370638 [info ] [MainThread]:   schema: SCRYFALL
+[0m13:30:51.370998 [info ] [MainThread]:   authenticator: externalbrowser
+[0m13:30:51.371367 [info ] [MainThread]:   oauth_client_id: None
+[0m13:30:51.371714 [info ] [MainThread]:   query_tag: None
+[0m13:30:51.372073 [info ] [MainThread]:   client_session_keep_alive: False
+[0m13:30:51.372439 [info ] [MainThread]:   host: None
+[0m13:30:51.372789 [info ] [MainThread]:   port: None
+[0m13:30:51.373985 [info ] [MainThread]:   proxy_host: None
+[0m13:30:51.374610 [info ] [MainThread]:   proxy_port: None
+[0m13:30:51.375267 [info ] [MainThread]:   protocol: None
+[0m13:30:51.375816 [info ] [MainThread]:   connect_retries: 1
+[0m13:30:51.376263 [info ] [MainThread]:   connect_timeout: None
+[0m13:30:51.376694 [info ] [MainThread]:   retry_on_database_errors: False
+[0m13:30:51.377194 [info ] [MainThread]:   retry_all: False
+[0m13:30:51.377785 [info ] [MainThread]:   insecure_mode: False
+[0m13:30:51.378624 [info ] [MainThread]:   reuse_connections: True
+[0m13:30:51.379118 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m13:30:51.379713 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m13:30:51.381417 [info ] [MainThread]: Registered adapter: snowflake=1.11.0
+[0m13:30:51.566064 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m13:30:51.622606 [debug] [MainThread]: Using snowflake connection "debug"
+[0m13:30:51.623081 [debug] [MainThread]: On debug: select 1 as id
+[0m13:30:51.623484 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:30:52.421641 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.798 seconds
+[0m13:30:52.423297 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:30:52.423948 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:30:52.424910 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.9330722, "process_in_blocks": "0", "process_kernel_time": 0.46187, "process_mem_max_rss": "144793600", "process_out_blocks": "0", "process_user_time": 2.15869}
+[0m13:30:52.425706 [debug] [MainThread]: Command `dbt debug` succeeded at 13:30:52.425529 after 1.93 seconds
+[0m13:30:52.426301 [debug] [MainThread]: Connection 'debug' was left open.
+[0m13:30:52.426791 [debug] [MainThread]: On debug: Close
+[0m13:30:52.558142 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11271a190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1128279b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11272bac0>]}
+[0m13:30:52.558945 [debug] [MainThread]: Flushing usage events
+[0m13:30:53.246970 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:31:29.757977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10450cc20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105ba3750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105ba3890>]}
+
+
+============================== 13:31:29.763500 | 548e3a8f-d34e-47f7-b0e8-aa2fcb5b396c ==============================
+[0m13:31:29.763500 [info ] [MainThread]: Running with dbt=1.11.2
+[0m13:31:29.764190 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'write_json': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'cache_selected_only': 'False', 'partial_parse': 'True', 'use_colors': 'True', 'profiles_dir': '/Users/stefan/.dbt', 'static_parser': 'True', 'introspect': 'True', 'debug': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'fail_fast': 'False', 'target_path': 'None', 'log_path': 'logs', 'no_print': 'None', 'log_cache_events': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'printer_width': '80'}
+[0m13:31:29.778017 [info ] [MainThread]: dbt version: 1.11.2
+[0m13:31:29.778583 [info ] [MainThread]: python version: 3.13.11
+[0m13:31:29.778971 [info ] [MainThread]: python path: /Users/stefan/projects/biz_dbt_scryfall/.venv/bin/python
+[0m13:31:29.779381 [info ] [MainThread]: os info: macOS-13.7.8-x86_64-i386-64bit-Mach-O
+[0m13:31:29.779811 [info ] [MainThread]: Using profiles dir at /Users/stefan/.dbt
+[0m13:31:29.780192 [info ] [MainThread]: Using profiles.yml file at /Users/stefan/.dbt/profiles.yml
+[0m13:31:29.780570 [info ] [MainThread]: Using dbt_project.yml file at /Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml
+[0m13:31:29.780968 [info ] [MainThread]: Configuration:
+[0m13:31:29.781345 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:31:29.781708 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:31:29.782066 [info ] [MainThread]: Required dependencies:
+[0m13:31:29.782523 [debug] [MainThread]: Executing "git --help"
+[0m13:31:29.804277 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:31:29.805368 [debug] [MainThread]: STDERR: "b''"
+[0m13:31:29.805959 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:31:29.807870 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:31:29.808861 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:31:29.809734 [info ] [MainThread]: dbt looked for a profiles.yml file in /Users/stefan/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:31:29.810247 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/stefan/projects/biz_dbt_scryfall/dbt_project.yml> not found
+
+[0m13:31:29.811450 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.13132067, "process_in_blocks": "0", "process_kernel_time": 0.199315, "process_mem_max_rss": "99565568", "process_out_blocks": "0", "process_user_time": 1.441738}
+[0m13:31:29.812214 [debug] [MainThread]: Command `dbt debug` failed at 13:31:29.812065 after 0.13 seconds
+[0m13:31:29.812875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105bb3bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105bddb50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105c39260>]}
+[0m13:31:29.813630 [debug] [MainThread]: Flushing usage events
+[0m13:31:30.490296 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: card
+    database: SBX_STEFANVANDEWEERDT
+    schema: SCRYFALL
+    loader: Custom
+    tables:
+      - name: scryfall_cards
+        description: "holds all cards downloaded from scryfall.com"
